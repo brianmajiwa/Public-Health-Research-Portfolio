@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+title: "Public Health Research Portfolio"
+message: "If you use or reference this repository, please cite it using the metadata below."
+type: software
+
+authors:
+
+* family-names: "Majiwa"
+  given-names: "Brian Odhiambo"
+  orcid: "https://orcid.org/0009-0004-6075-4637"
+
+repository-code: "https://github.com/brianmajiwa/Public-Health-Research-Portfolio"
+
+url: "https://github.com/brianmajiwa/Public-Health-Research-Portfolio"
+
+abstract: >
+A professional technical portfolio demonstrating public health research,
+epidemiology, disease surveillance, implementation science, infectious
+disease research, research data management, and applied analytics
+through evidence-based projects.
+
+keywords:
+
+* Public Health
+* Epidemiology
+* Disease Surveillance
+* Operational Research
+* Implementation Science
+* Health Systems Research
+* Infectious Diseases
+* Antimicrobial Resistance
+* Malaria
+* Research Data Management
+* Data Analytics
+* Public Health Analytics
+
+license: MIT
+
+version: "1.0.0"
+
+date-released: "2026-07-05"
