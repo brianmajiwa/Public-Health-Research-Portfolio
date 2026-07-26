@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner/github_repository_banner.png" alt="Repository Banner">
+</p>
+
 # Public Health Research Portfolio
 
 Medical Microbiology • Public Health Research • Disease Surveillance • Health Data Analytics
