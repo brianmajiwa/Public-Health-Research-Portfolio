@@ -1,5 +1,7 @@
 # Public Health Research Portfolio
 
+Medical Microbiology • Public Health Research • Disease Surveillance • Health Data Analytics
+
 > **A professional portfolio showcasing verified experience in public health research, epidemiology, infectious disease surveillance, medical microbiology, laboratory quality systems, and health data analytics through evidence-based technical documentation.**
 
 ---
@@ -547,8 +549,8 @@ As the repository continues to evolve, new case studies, methodologies, analytic
 
 ---
 
-**Version:** **1.0.0**
+**Version:** **1.1.0**
 
 **Repository Status:** **Actively Maintained**
 
-**Last Updated:** July 2026
+**Last Updated:**8 July 2026
