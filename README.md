@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner/github_repository_banner.png" alt="Repository Banner">
+  <img src="assets/banner/github_repository_banner.png" alt="Public Health Research Portfolio Banner" width="100%">
 </p>
 
 # Public Health Research Portfolio
